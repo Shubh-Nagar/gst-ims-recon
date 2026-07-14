@@ -1,0 +1,42 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  background-color: #0b0e1a;
+  color: #e4eaf5;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #111827;
+}
+::-webkit-scrollbar-thumb {
+  background: #2e3f62;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #5d7aad;
+}
+
+/* Remove default button/input styles */
+button {
+  cursor: pointer;
+}
+input, select {
+  font-family: inherit;
+}
